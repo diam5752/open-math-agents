@@ -1,0 +1,99 @@
+{
+  "owner": "diam5752",
+  "repository": "diam5752/open-math-agents",
+  "release_branch": "verified/five-additional-2026-12-01",
+  "release_commit": "948bfdb5bfe849929993e2fc7e6df2d819ec8d32",
+  "release_tree": "7f86781599ddbc1524729378a0bd133c31501e20",
+  "fresh_pr_search_at_utc": "2026-12-01T13:46:57Z",
+  "prior_matching_prs": [],
+  "statement_prs": {
+    "mo-436469": {
+      "number": 169278,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/169278",
+      "phase": "statement_review_pending",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "comments_at_last_check": 0
+    },
+    "mo-297662": {
+      "number": 169306,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/169306",
+      "phase": "statement_review_pending",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "comments_at_last_check": 0
+    },
+    "mo-39063": {
+      "number": 169325,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/169325",
+      "phase": "statement_review_pending",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "comments_at_last_check": 0
+    },
+    "mo-428237": {
+      "number": 169341,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/169341",
+      "phase": "statement_review_pending",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "comments_at_last_check": 0
+    },
+    "mo-222365": {
+      "number": 169360,
+      "url": "https://github.com/lefttosolve2/open-math-agents/pull/169360",
+      "phase": "statement_review_pending",
+      "state": "open",
+      "draft": false,
+      "merged": false,
+      "comments_at_last_check": 0
+    }
+  },
+  "statement_branches": {
+    "mo-436469": {
+      "branch": "submit/mo-436469",
+      "commit": "286aad692f417f79e70ce15f84fbcb0c120ca475"
+    },
+    "mo-297662": {
+      "branch": "submit/mo-297662",
+      "commit": "6bb2de80a074c97b30fc4af270323c6bf11549d5"
+    },
+    "mo-39063": {
+      "branch": "submit/mo-39063",
+      "commit": "f157fe1a7ed412e83773a6363474dbfa43a3d6ad"
+    },
+    "mo-428237": {
+      "branch": "submit/mo-428237",
+      "commit": "d297ebf1909000db07afe499321ec86e82a652e1"
+    },
+    "mo-222365": {
+      "branch": "submit/mo-222365",
+      "commit": "a22e4a2d4928132682bdf48f05ad478b3acf8d01"
+    }
+  },
+  "phase": "statement_review_pending",
+  "proof_publication": {
+    "phase": "complete_proofs_public",
+    "commit": "948bfdb5bfe849929993e2fc7e6df2d819ec8d32",
+    "url": "https://github.com/diam5752/open-math-agents/tree/948bfdb5bfe849929993e2fc7e6df2d819ec8d32"
+  },
+  "status_recorded_at_utc": "2026-12-01T13:59:59+00:00",
+  "desk_lease_releases": {
+    "mo-436469": {
+      "reason": "submitted",
+      "http_status": "200",
+      "released": true,
+      "recorded_at_utc": "2026-12-01T14:00:08+00:00"
+    },
+    "mo-297662": {
+      "reason": "submitted",
+      "http_status": "200",
+      "released": true,
+      "recorded_at_utc": "2026-12-01T14:00:21+00:00"
+    }
+  }
+}

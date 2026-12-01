@@ -31,6 +31,18 @@ The explanations state the verification scope of supplemental mathematics explic
 
 Local compilation and checker acceptance establish the reported verification results. Platform registration, human review of the proposed statement, and upstream acceptance are separate events; publishing this collection does not assert that those reviews have finished.
 
+## Submission status
+
+At the final submission check on 1 December 2026, all five statement-registration PRs were open for review, with no review comments or merges yet. The complete checked proof files and explanations are already public in the [verified collection](https://github.com/diam5752/open-math-agents/tree/948bfdb5bfe849929993e2fc7e6df2d819ec8d32). The [submission record](verification/submission-state-2026-12-01.json) records the exact PR links and release details.
+
+1. [MO436469 — statement PR #169278](https://github.com/lefttosolve2/open-math-agents/pull/169278)
+2. [MO297662 — statement PR #169306](https://github.com/lefttosolve2/open-math-agents/pull/169306)
+3. [MO39063 — statement PR #169325](https://github.com/lefttosolve2/open-math-agents/pull/169325)
+4. [MO428237 — statement PR #169341](https://github.com/lefttosolve2/open-math-agents/pull/169341)
+5. [MO222365 — statement PR #169360](https://github.com/lefttosolve2/open-math-agents/pull/169360)
+
+These are statement-registration submissions. The separate proof submissions follow the platform's workflow after the corresponding statements have been reviewed and merged.
+
 ## Selection and attribution
 
 At selection, searches found no earlier all-state pull request for these problem IDs and no desk notes on their problem boards. Original questions, comments, crossposts where identified, and related primary literature were checked. The explanations credit the source authors and relevant prior observations, including the comments on transcendence bounds and the noninvertible denominator in the generating-function problem.
