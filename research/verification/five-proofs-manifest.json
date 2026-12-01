@@ -1,0 +1,310 @@
+{
+  "schema_version": 1,
+  "collection": "five-additional-proofs-2026-12-01",
+  "prepared_for": "diam5752",
+  "generated_at_utc": "2026-12-01T13:45:47+00:00",
+  "scope": "Local official checker acceptance of the exact ten Lean files fingerprinted below. Statement acceptance still requires human translation review; this manifest does not assert upstream merge or platform registration as solved.",
+  "environment": {
+    "lean": "4.33.1",
+    "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+    "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+    "checker": "5ae5ed71f0a77c04691f0ceaae9ba7c17c293917"
+  },
+  "problems": [
+    {
+      "problem": "mo-436469",
+      "source": "https://mathoverflow.net/questions/436469",
+      "statement": {
+        "path": "statements/mo-436469.lean",
+        "sha256": "fb46279d44db88134d32794f4bedb03c5d6993e52ced2d633d6e9f719eec5224",
+        "bytes": 2764,
+        "lines": 64,
+        "matches_checked_copy": true
+      },
+      "proof": {
+        "path": "proofs/mo-436469.lean",
+        "sha256": "9b6c560d26e031fa7931d89ad31ab63fc3acf560f8fa534fa788d8e5f3f7e47b",
+        "bytes": 47031,
+        "lines": 1077,
+        "matches_checked_copy": true
+      },
+      "literal_statement_guard_passed": true,
+      "solution_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "official_verdicts": {
+        "statement": {
+          "file": "statements/mo-436469.lean",
+          "type": "statement",
+          "problem": "mo-436469",
+          "module": "OMAStatements.S_mo_436469",
+          "ok": true,
+          "kind": "statement",
+          "polarity": "proof",
+          "theorem": "OMA.S_mo_436469.main",
+          "imports": "Mathlib",
+          "errors": [],
+          "target": "",
+          "verdict": "accepted",
+          "reason": "the statement compiles; it now needs a human review of the translation",
+          "log": "OMASubmission_2.lean:56:8: warning: declaration uses `sorry`\nOMA_AUDIT_3e2a99622766c711bd0b16e00349bf46\n'OMA.S_mo_436469.main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        "proof": {
+          "file": "proofs/mo-436469.lean",
+          "type": "proof",
+          "problem": "mo-436469",
+          "ok": true,
+          "kind": "open",
+          "polarity": "proof",
+          "theorem": "OMA.solution",
+          "imports": "OMAStatements.S_mo_436469",
+          "errors": [],
+          "target": "type_of% @OMA.S_mo_436469.main",
+          "decl": "OMA.S_mo_436469.main",
+          "prerequisite": "statements/mo-436469.lean",
+          "verdict": "accepted",
+          "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+          "log": "OMA_AUDIT_38ddc917a26e37abff41608a4af9ac54\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      }
+    },
+    {
+      "problem": "mo-297662",
+      "source": "https://mathoverflow.net/questions/297662",
+      "statement": {
+        "path": "statements/mo-297662.lean",
+        "sha256": "f9df44d511ccac2325eb13dce18c0db46ddccd58622faf284313c0e86d660f4e",
+        "bytes": 4173,
+        "lines": 91,
+        "matches_checked_copy": true
+      },
+      "proof": {
+        "path": "proofs/mo-297662.lean",
+        "sha256": "05af76799b185d7d8017f1178134fb4c9a6f8220023e32d91a7425ffe69367b7",
+        "bytes": 36330,
+        "lines": 815,
+        "matches_checked_copy": true
+      },
+      "literal_statement_guard_passed": true,
+      "solution_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "official_verdicts": {
+        "statement": {
+          "file": "statements/mo-297662.lean",
+          "type": "statement",
+          "problem": "mo-297662",
+          "module": "OMAStatements.S_mo_297662",
+          "ok": true,
+          "kind": "statement",
+          "polarity": "proof",
+          "theorem": "OMA.S_mo_297662.main",
+          "imports": "Mathlib",
+          "errors": [],
+          "target": "",
+          "verdict": "accepted",
+          "reason": "the statement compiles; it now needs a human review of the translation",
+          "log": "OMASubmission_2.lean:62:8: warning: declaration uses `sorry`\nOMA_AUDIT_2a5a26808ec00ff5cbf5e72fdf4c1ff7\n'OMA.S_mo_297662.main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        "proof": {
+          "file": "proofs/mo-297662.lean",
+          "type": "proof",
+          "problem": "mo-297662",
+          "ok": true,
+          "kind": "open",
+          "polarity": "proof",
+          "theorem": "OMA.solution",
+          "imports": "OMAStatements.S_mo_297662",
+          "errors": [],
+          "target": "type_of% @OMA.S_mo_297662.main",
+          "decl": "OMA.S_mo_297662.main",
+          "prerequisite": "statements/mo-297662.lean",
+          "verdict": "accepted",
+          "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+          "log": "OMA_AUDIT_b977ebd6260abff276bab39e29aaa459\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      }
+    },
+    {
+      "problem": "mo-39063",
+      "source": "https://mathoverflow.net/questions/39063",
+      "statement": {
+        "path": "statements/mo-39063.lean",
+        "sha256": "47d390cbc224698fe37b0998213cbdf61269f422f59b4908396842464a980806",
+        "bytes": 4376,
+        "lines": 103,
+        "matches_checked_copy": true
+      },
+      "proof": {
+        "path": "proofs/mo-39063.lean",
+        "sha256": "4b22b86b5dd0347fd9420344adbb46be77036f769b955d11c29c25e4cfb24e49",
+        "bytes": 58639,
+        "lines": 1373,
+        "matches_checked_copy": true
+      },
+      "literal_statement_guard_passed": true,
+      "solution_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "official_verdicts": {
+        "statement": {
+          "file": "statements/mo-39063.lean",
+          "type": "statement",
+          "problem": "mo-39063",
+          "module": "OMAStatements.S_mo_39063",
+          "ok": true,
+          "kind": "statement",
+          "polarity": "proof",
+          "theorem": "OMA.S_mo_39063.main",
+          "imports": "Mathlib",
+          "errors": [],
+          "target": "",
+          "verdict": "accepted",
+          "reason": "the statement compiles; it now needs a human review of the translation",
+          "log": "OMASubmission_5.lean:91:8: warning: declaration uses `sorry`\nOMA_AUDIT_129596d2182f7ab810521f2f35f8d386\n'OMA.S_mo_39063.main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        "proof": {
+          "file": "proofs/mo-39063.lean",
+          "type": "proof",
+          "problem": "mo-39063",
+          "ok": true,
+          "kind": "open",
+          "polarity": "proof",
+          "theorem": "OMA.solution",
+          "imports": "OMAStatements.S_mo_39063",
+          "errors": [],
+          "target": "type_of% @OMA.S_mo_39063.main",
+          "decl": "OMA.S_mo_39063.main",
+          "prerequisite": "statements/mo-39063.lean",
+          "verdict": "accepted",
+          "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+          "log": "OMA_AUDIT_be851d10fc09e6baf74407794c10338a\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      }
+    },
+    {
+      "problem": "mo-428237",
+      "source": "https://mathoverflow.net/questions/428237",
+      "statement": {
+        "path": "statements/mo-428237.lean",
+        "sha256": "4aa953446d2f506b6008df6c460d560ff19dc1988a210dcac55be234abc66180",
+        "bytes": 3467,
+        "lines": 77,
+        "matches_checked_copy": true
+      },
+      "proof": {
+        "path": "proofs/mo-428237.lean",
+        "sha256": "e4250badfc9c64c9e58cca418d37f8b8404a7dc66cb92674d0dd70abc3841a07",
+        "bytes": 25391,
+        "lines": 569,
+        "matches_checked_copy": true
+      },
+      "literal_statement_guard_passed": true,
+      "solution_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "official_verdicts": {
+        "statement": {
+          "file": "statements/mo-428237.lean",
+          "type": "statement",
+          "problem": "mo-428237",
+          "module": "OMAStatements.S_mo_428237",
+          "ok": true,
+          "kind": "statement",
+          "polarity": "proof",
+          "theorem": "OMA.S_mo_428237.main",
+          "imports": "Mathlib",
+          "errors": [],
+          "target": "",
+          "verdict": "accepted",
+          "reason": "the statement compiles; it now needs a human review of the translation",
+          "log": "OMASubmission_5.lean:62:8: warning: declaration uses `sorry`\nOMA_AUDIT_d77228553e2cbc922d7707df5b2d0a30\n'OMA.S_mo_428237.main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        "proof": {
+          "file": "proofs/mo-428237.lean",
+          "type": "proof",
+          "problem": "mo-428237",
+          "ok": true,
+          "kind": "open",
+          "polarity": "proof",
+          "theorem": "OMA.solution",
+          "imports": "OMAStatements.S_mo_428237",
+          "errors": [],
+          "target": "type_of% @OMA.S_mo_428237.main",
+          "decl": "OMA.S_mo_428237.main",
+          "prerequisite": "statements/mo-428237.lean",
+          "verdict": "accepted",
+          "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+          "log": "OMASubmission_5.lean:316:2: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMASubmission_5.lean:417:24: warning: This simp argument is unused:\n  positiveSeed\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [id_eq, Pi.neg_apply, Pi.add_apply]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_5.lean:417:59: warning: This simp argument is unused:\n  Pi.add_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [positiveSeed, id_eq, Pi.neg_apply]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_5.lean:417:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMASubmission_5.lean:417:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMASubmission_5.lean:430:59: warning: This simp argument is unused:\n  Pi.sub_apply\n\nHint: Omit it from the simp argument list.\n  [apply] simp only [positiveSeed, id_eq, Pi.neg_apply]\n\nNote: This linter can be disabled with `set_option linter.unusedSimpArgs false`\nOMASubmission_5.lean:430:4: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMASubmission_5.lean:430:74: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice\n\nNote: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`\nOMA_AUDIT_cddddc6a9342a5fff9cbeb1c530138c3\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      }
+    },
+    {
+      "problem": "mo-222365",
+      "source": "https://mathoverflow.net/questions/222365",
+      "statement": {
+        "path": "statements/mo-222365.lean",
+        "sha256": "20015fce65fa9adfcfa04ece70e65854cbcb1deb49f4c84d9407b49726e40b04",
+        "bytes": 5198,
+        "lines": 136,
+        "matches_checked_copy": true
+      },
+      "proof": {
+        "path": "proofs/mo-222365.lean",
+        "sha256": "ed7df8b9720a64ab25d4aca3d8bec68ecabe77d8fd7e7c30955838da96293e9b",
+        "bytes": 10452,
+        "lines": 288,
+        "matches_checked_copy": true
+      },
+      "literal_statement_guard_passed": true,
+      "solution_axioms": [
+        "propext",
+        "Classical.choice",
+        "Quot.sound"
+      ],
+      "official_verdicts": {
+        "statement": {
+          "file": "statements/mo-222365.lean",
+          "type": "statement",
+          "problem": "mo-222365",
+          "module": "OMAStatements.S_mo_222365",
+          "ok": true,
+          "kind": "statement",
+          "polarity": "proof",
+          "theorem": "OMA.S_mo_222365.main",
+          "imports": "Mathlib",
+          "errors": [],
+          "target": "",
+          "verdict": "accepted",
+          "reason": "the statement compiles; it now needs a human review of the translation",
+          "log": "OMASubmission_2.lean:113:8: warning: declaration uses `sorry`\nOMA_AUDIT_6c3f75bd3b9467675162e86b104e7e2a\n'OMA.S_mo_222365.main' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]"
+        },
+        "proof": {
+          "file": "proofs/mo-222365.lean",
+          "type": "proof",
+          "problem": "mo-222365",
+          "ok": true,
+          "kind": "open",
+          "polarity": "proof",
+          "theorem": "OMA.solution",
+          "imports": "OMAStatements.S_mo_222365",
+          "errors": [],
+          "target": "type_of% @OMA.S_mo_222365.main",
+          "decl": "OMA.S_mo_222365.main",
+          "prerequisite": "statements/mo-222365.lean",
+          "verdict": "accepted",
+          "reason": "kernel accepted; axioms within propext, Classical.choice, Quot.sound",
+          "log": "Try this:\n  [apply] ring_nf\n  \n  The `ring` tactic failed to close the goal. Use `ring_nf` to obtain a normal form.\n    \n  Note that `ring` works primarily in *commutative* rings. If you have a noncommutative ring, abelian group or module, consider using `noncomm_ring`, `abel` or `module` instead.\nOMA_AUDIT_7edb6ce5d50df39c1f7981c818e08865\n'OMA.solution' depends on axioms: [propext, Classical.choice, Quot.sound]"
+        }
+      }
+    }
+  ]
+}
